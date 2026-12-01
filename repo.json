@@ -1,0 +1,42 @@
+{
+  "repo": "LG-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "LG Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for LG Laptop (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lg"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/LG/LG gram 2018 Z980 Z990",
+      "slug": "lg-gram-2018-z980-z990-efi",
+      "title_en": "LG gram 2018 Z980 Z990",
+      "folder": "LG-gram-2018-Z980-Z990",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/LG/LG gram Z90N",
+      "slug": "lg-gram-z90n-efi",
+      "title_en": "LG gram Z90N",
+      "folder": "LG-gram-Z90N",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/LG/LG Ultra PC (17U70N R AAS7U1)",
+      "slug": "lg-ultra-pc-17u70n-r-aas7u1-efi",
+      "title_en": "LG Ultra PC 17U70N R AAS7U1",
+      "folder": "LG-Ultra-PC-17U70N-R-AAS7U1",
+      "version": "1.0.8"
+    }
+  ]
+}

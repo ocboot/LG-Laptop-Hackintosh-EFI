@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "LG Laptop",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for LG Laptop (3 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for LG Laptop Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",

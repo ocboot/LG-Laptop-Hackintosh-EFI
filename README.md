@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **LG gram 2018 Z980 Z990** — [EFI Download](https://github.com/ocboot/LG-Laptop-Hackintosh-EFI/releases/download/latest/LG-gram-2018-Z980-Z990-EFI.7z) · [Details](https://ocboot.com/lg-gram-2018-z980-z990-efi/)
-- **LG gram Z90N** — [EFI Download](https://github.com/ocboot/LG-Laptop-Hackintosh-EFI/releases/download/latest/LG-gram-Z90N-EFI.7z) · [Details](https://ocboot.com/lg-gram-z90n-efi/)
-- **LG Ultra PC 17U70N R AAS7U1** — [EFI Download](https://github.com/ocboot/LG-Laptop-Hackintosh-EFI/releases/download/latest/LG-Ultra-PC-17U70N-R-AAS7U1-EFI.7z) · [Details](https://ocboot.com/lg-ultra-pc-17u70n-r-aas7u1-efi/)
+- **LG gram 2018 Z980 Z990** — [EFI Download](https://github.com/ocboot/LG-Laptop-Hackintosh-EFI/releases/download/latest/LG-gram-2018-Z980-Z990-EFI.7z) · [Details](https://ocboot.com/lg-gram-2018-z980-z990-hackintosh-efi/)
+- **LG gram Z90N** — [EFI Download](https://github.com/ocboot/LG-Laptop-Hackintosh-EFI/releases/download/latest/LG-gram-Z90N-EFI.7z) · [Details](https://ocboot.com/lg-gram-z90n-hackintosh-efi/)
+- **LG Ultra PC 17U70N R AAS7U1** — [EFI Download](https://github.com/ocboot/LG-Laptop-Hackintosh-EFI/releases/download/latest/LG-Ultra-PC-17U70N-R-AAS7U1-EFI.7z) · [Details](https://ocboot.com/lg-ultra-pc-17u70n-r-aas7u1-hackintosh-efi/)
 
 ## Installation Guide
 
